@@ -1,0 +1,17 @@
+version: 2
+# Weekly grouped Dependabot updates (added by Sentinel, 1 Jan 2027).
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      timezone: "Australia/Sydney"
+    groups:
+      actions-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      actions-all:
+        patterns:
+          - "*"
